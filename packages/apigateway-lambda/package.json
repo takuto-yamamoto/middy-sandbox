@@ -8,7 +8,25 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "devDependencies": {
+    "@types/aws-lambda": "^8.10.160",
+    "@types/http-errors": "^2.0.5",
     "@types/node": "^25.0.10",
     "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@aws-lambda-powertools/parser": "^2.30.2",
+    "@middy/core": "^7.0.2",
+    "@middy/http-cors": "^7.0.2",
+    "@middy/http-error-handler": "^7.0.2",
+    "@middy/http-event-normalizer": "^7.0.2",
+    "@middy/http-header-normalizer": "^7.0.2",
+    "@middy/http-json-body-parser": "^7.0.2",
+    "@middy/http-partial-response": "^7.0.2",
+    "@middy/http-response-serializer": "^7.0.2",
+    "@middy/http-security-headers": "^7.0.2",
+    "@middy/http-urlencode-path-parser": "^7.0.2",
+    "aws-lambda": "^1.0.7",
+    "http-errors": "^2.0.1",
+    "zod": "^4.3.6"
   }
 }

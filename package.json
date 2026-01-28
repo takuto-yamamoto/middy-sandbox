@@ -1,8 +1,17 @@
 {
   "name": "middy-sandbox",
   "version": "1.0.0",
-  "scripts": {},
+  "scripts": {
+    "check:lint": "eslint ."
+  },
   "author": "takuto-yamamoto",
   "license": "MIT",
-  "packageManager": "pnpm@10.28.2"
+  "packageManager": "pnpm@10.28.2",
+  "devDependencies": {
+    "@eslint/js": "^9.39.2",
+    "eslint": "^9.39.2",
+    "eslint-config-flat-gitignore": "^2.1.0",
+    "eslint-plugin-import": "^2.32.0",
+    "typescript-eslint": "^8.54.0"
+  }
 }
